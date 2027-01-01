@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — QIVIO</title>
+  <meta name="description" content="Privacy Policy for the QIVIO Android quiz application." />
+  <style>
+    :root {
+      --bg: #0b0719;
+      --surface: #15102b;
+      --surface-elevated: #1e173d;
+      --border: #2e2459;
+      --text: #f3f0ff;
+      --muted: #b6add9;
+      --accent: #00e5ff;
+      --accent-2: #8b5cf6;
+      --ok: #00e676;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f4ff;
+        --surface: #ffffff;
+        --surface-elevated: #efeaff;
+        --border: #d8cff5;
+        --text: #16102e;
+        --muted: #4f4673;
+        --accent: #4f46e5;
+        --accent-2: #7c3aed;
+        --ok: #059669;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #7c3aed, #2979ff, #00e5ff);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      font-size: 18px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+      line-height: 1.2;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .summary-pill {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .summary-pill strong {
+      display: block;
+      color: var(--ok);
+      font-size: 0.85rem;
+      margin-bottom: 2px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.93rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    code {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.88em;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+      header,
+      section {
+        border-color: #cccccc;
+        background: #ffffff;
+        break-inside: avoid;
+      }
+      h2,
+      a,
+      .summary-pill strong {
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">Q</span>
+        <span class="brand-name">QIVIO</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        App: <strong>QIVIO</strong> &bull; Package ID: <code>com.aistudio.qivio.qtvnrm</code> &bull; Version: 1.0<br />
+        Effective Date: <strong>January 1, 2027</strong> &bull; Last Updated: <strong>January 1, 2027</strong>
+      </p>
+
+      <div class="summary-grid" aria-label="Privacy Summary">
+        <div class="summary-pill">
+          <strong>On-Device Storage Only</strong>
+          Progress, stats, and settings stay strictly on your device.
+        </div>
+        <div class="summary-pill">
+          <strong>No Account Required</strong>
+          No sign-up, login, email, or phone number collected.
+        </div>
+        <div class="summary-pill">
+          <strong>No Ads or Tracking</strong>
+          No advertising SDKs, analytics trackers, or data selling.
+        </div>
+        <div class="summary-pill">
+          <strong>Offline Operation</strong>
+          No internet permission requested by the app.
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>QIVIO</strong> ("we", "our", or "the App") handles information when you use the QIVIO Android application (<code>com.aistudio.qivio.qtvnrm</code>).
+      </p>
+      <p>
+        QIVIO is designed as an offline, privacy-first quiz application. We do <strong>not</strong> operate external user accounts, cloud databases, advertising networks, or analytics tracking services, and we do <strong>not</strong> collect or transmit your personal data to our servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>
+        To provide game progress, prevent repeated questions, and remember your preferences, QIVIO stores the following data locally on your device using Android Room (SQLite) and Jetpack DataStore:
+      </p>
+      <ul>
+        <li><strong>Player Profile Data:</strong> Local display name/username (default: "Player"), selected avatar, selected accent theme, XP, coins, level, login streak, and favorite categories.</li>
+        <li><strong>Quiz Progress &amp; History:</strong> Completed quiz session records (category, format, difficulty, score, accuracy, duration, XP/coins earned), daily/weekly mission progress, unlocked avatars/themes/badges, and previously seen question IDs/fingerprints.</li>
+        <li><strong>App Preferences:</strong> Selected quiz language (English, Hindi, Bengali, Tamil, Spanish, or French), Text-to-Speech settings (read aloud, read options, voice speed), sound effects toggle, haptics toggle, auto-next question toggle, display theme mode, high-contrast mode, and larger-text accessibility preference.</li>
+      </ul>
+      <p>
+        This information never leaves the app except if you have Android's built-in device backup enabled (described in Section 6).
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Information We Do Not Collect</h2>
+      <p>QIVIO does <strong>not</strong> collect, access, or process:</p>
+      <ul>
+        <li>Real name, email address, phone number, postal address, or account credentials.</li>
+        <li>Contacts, photos, videos, files, camera, microphone, or precise/approximate location.</li>
+        <li>Advertising IDs, device fingerprints, browsing activity, or financial/payment information.</li>
+        <li>Server-side crash analytics or behavioral tracking events.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. App Permissions &amp; System Services</h2>
+      <p>QIVIO follows the principle of least privilege and declares only the minimal permission and system query required for gameplay features:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission / Query</th>
+            <th>Type</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>android.permission.VIBRATE</code></td>
+            <td>Install-time (normal)</td>
+            <td>Provides optional tactile haptic feedback when answering questions or interacting with buttons. You can turn this off in Settings.</td>
+          </tr>
+          <tr>
+            <td><code>android.intent.action.TTS_SERVICE</code></td>
+            <td>Package visibility query (<code>&lt;queries&gt;</code>)</td>
+            <td>Allows QIVIO to detect and use your device's installed Text-to-Speech (TTS) engine to read quiz questions and answer feedback aloud in your chosen quiz language.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top: 12px;">
+        QIVIO does <strong>not</strong> request the <code>INTERNET</code> permission, runtime dangerous permissions, or broad storage/media permissions.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Text-to-Speech &amp; Third-Party Services</h2>
+      <p>
+        QIVIO does not include third-party advertising SDKs, social login SDKs, or analytics libraries.
+      </p>
+      <p>
+        When the optional voice reader is enabled, QIVIO passes quiz question text and answer feedback to the Text-to-Speech engine configured on your Android device (for example, Speech Services by Google or your device manufacturer's TTS engine). Any voice pack downloads or speech synthesis performed by that system engine are governed by the privacy policy of your device's TTS provider. You can disable voice reading at any time inside QIVIO's <strong>Settings</strong> screen or via the audio button during a quiz.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Device Backups</h2>
+      <p>
+        QIVIO permits standard Android Auto Backup (<code>android:allowBackup="true"</code>). If you enable device backup in your Android settings, Android may back up your local app database and preferences to your personal Google account backup storage in accordance with Google's privacy policy. We do not have access to your backup data.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>
+        Your quiz data remains on your device only for as long as you keep it. You can permanently delete all data stored by QIVIO at any time using either method:
+      </p>
+      <ul>
+        <li><strong>In-App Reset:</strong> Open <strong>Profile &rarr; Settings &rarr; Reset Progress &rarr; Reset</strong> to immediately erase your XP, coins, history, unlocked items, streaks, and preferences.</li>
+        <li><strong>Android System Controls:</strong> Clear the app's storage in your device's <strong>Settings &rarr; Apps &rarr; QIVIO &rarr; Storage</strong>, or uninstall QIVIO from your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>
+        Because QIVIO operates locally without collecting personal information, creating accounts, serving ads, or allowing user-to-user messaging, it does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe any personal information was inadvertently shared with us via email support, please contact us and we will promptly delete it.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Security</h2>
+      <p>
+        All app records are kept within Android's sandboxed application storage, isolated from other apps on your device by the Android operating system. We do not transmit your quiz data over external networks.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if QIVIO adds new features or changes how data is handled. Any updates will be published on this page with an updated "Last Updated" date.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have questions or concerns about this Privacy Policy or QIVIO's privacy practices, please contact us at:
+      </p>
+      <p>
+        Email: <a href="mailto:godlarsad85@gmail.com">godlarsad85@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2027 QIVIO. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
